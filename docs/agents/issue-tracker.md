@@ -18,7 +18,12 @@ Issues and specs for this repo live as GitHub issues. Use the `gh` CLI for all o
 > ```
 >
 > If it prints anything other than `adityatejamokkapati/social-shortfilm-roots-of-resistance`,
-> **stop** and fix the remote before writing.
+> **stop** and fix it before writing.
+>
+> The repair is `gh repo set-default adityatejamokkapati/social-shortfilm-roots-of-resistance`.
+> gh does not infer from `origin` alone — it reads a `remote.<name>.gh-resolved` marker in
+> `.git/config`, which only that command writes. Renaming or re-adding remotes does **not**
+> set it, so verify with `gh repo view` after any remote change rather than assuming.
 
 The local remotes are set up as:
 
